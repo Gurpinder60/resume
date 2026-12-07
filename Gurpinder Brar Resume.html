@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gurpinder Brar NEXUS Resume</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Plan: white page, heavy grotesque headlines, one blue accent. Swipeable product screens, then a tap-to-open career timeline. */
+:root{color-scheme:light;--bg:#FFFFFF;--soft:#F3F5FA;--line:#DDE1EA;--ink:#0F1420;--mute:#586074;--blue:#2449D8;--red:#C8371F;--green:#0B7F5C;--amber:#8F6400;
+--display:"Bricolage Grotesque","Arial Narrow",Arial,sans-serif;--sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:64px}html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.5 var(--sans);-webkit-font-smoothing:antialiased}
+.wrap{max-width:920px;margin:0 auto;padding:0 18px}
+h1,h2,h3{font-family:var(--display);font-weight:700;margin:0;text-wrap:balance;letter-spacing:-.01em}
+h2{font-size:clamp(26px,5vw,36px);line-height:1.1}
+.num,.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.kick{font:500 12px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--blue)}
+a{color:var(--blue);text-underline-offset:3px}:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+section{padding:44px 0;border-top:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.bar{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:52px}
+.bar b{font:700 17px/1 var(--display)}
+.bar nav{display:flex;gap:6px}
+.bar nav a{font:500 13px/1 var(--sans);color:var(--ink);text-decoration:none;padding:8px 10px;border-radius:99px}
+.bar nav a:hover{background:var(--soft)}
+</style>
+<div class="bar"><div class="wrap"><b>GB</b><nav aria-label="Sections"><a href="#product">Product</a><a href="#career">Career</a><a href="#contact">Contact</a></nav></div></div>
+
+<style>
+.hero{padding:40px 0 44px;display:flex;flex-direction:column;gap:18px}
+.hero h1{font-size:clamp(40px,10vw,84px);line-height:.95}
+.hero h1 span{color:var(--blue)}
+.hero p{margin:0;font-size:clamp(17px,2.6vw,20px);max-width:34em;color:var(--mute)}
+.hero p b{color:var(--ink);font-weight:600}
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px;padding-top:6px}
+.facts div{display:flex;flex-direction:column}
+.facts .num{font-size:26px;font-weight:500}.facts span{font-size:13px;color:var(--mute)}
+</style>
+<header class="wrap hero">
+  <div class="kick">Gurpinder Brar &middot; Marketing Intelligence Architect</div>
+  <h1>I turn messy ad data into <span>decisions.</span></h1>
+  <p>I built <b>NEXUS</b> alone. It does the work of a data engineer, an analyst and a data scientist for a paid media team.</p>
+  <div class="facts">
+    <div><b class="num">5+ yrs</b><span>agency analytics</span></div>
+    <div><b class="num">$1M+</b><span>monthly spend on client accounts</span></div>
+    <div><b class="num">1</b><span>engineer on NEXUS, zero to working product</span></div>
+  </div>
+</header>
+
+<style>
+.quick{padding:0 0 40px}
+.quick .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px}
+.q{border:1px solid var(--ink);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:4px}
+.q b{font:700 19px/1.15 var(--display)}.q span{font-size:14px;color:var(--mute)}
+.q .kick{color:var(--mute)}
+@media (max-width:640px){.quick .grid{grid-template-columns:1fr}}
+</style>
+<div class="wrap quick">
+  <div class="kick">The 30-second version</div>
+  <div class="grid">
+    <div class="q"><div class="kick">Built</div><b>A full analytics product, alone</b><span>NEXUS: data cleaning, daily diagnosis, budget planning and MMM in one tool.</span></div>
+    <div class="q"><div class="kick">Solved</div><b>Brands bidding against each other</b><span>Found the overlap at Parts Town and led the plan to merge the brands.</span></div>
+    <div class="q"><div class="kick">Saved</div><b>30% server run time</b><span>Rebuilt client data pipelines at Tinuiti. Also automated Etsy reporting.</span></div>
+  </div>
+</div>
+
+<style>
+.phead{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.sample{font:500 11px/1 var(--mono);color:var(--amber);border:1px solid var(--amber);border-radius:99px;padding:5px 9px}
+.reel{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:4px}
+.reel::-webkit-scrollbar{display:none}
+.screen{flex:0 0 min(100%,560px);min-width:0;scroll-snap-align:start;border:1px solid var(--ink);border-radius:14px;overflow:hidden;background:var(--bg);display:flex;flex-direction:column}
+.chrome{display:flex;align-items:center;gap:10px;padding:10px 14px;background:var(--ink);color:#fff}
+.chrome i{font:500 11px/1 var(--mono);font-style:normal;opacity:.65}
+.chrome b{font:700 16px/1.2 var(--display)}
+.body{padding:16px;display:flex;flex-direction:column;gap:12px;flex:1}
+.body>p{margin:0;font-size:14px;color:var(--mute)}
+.row{display:grid;grid-template-columns:4px 1fr auto;gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+.row:first-child{border-top:0}
+.stripe{align-self:stretch;border-radius:2px}.s-hi{background:var(--red)}.s-mid{background:var(--amber)}.s-ok{background:var(--green)}
+.row strong{font-weight:600;display:block;font-size:15px}.row small{color:var(--mute);font-size:13px}
+.pill{font:500 11px/1 var(--mono);padding:6px 9px;border-radius:99px;border:1px solid currentColor;white-space:nowrap}
+.cut{color:var(--red)}.keep{color:var(--green)}.watch{color:var(--amber)}
+.btn{font:600 13px/1 var(--sans);color:#fff;background:var(--blue);border:0;border-radius:8px;padding:9px 12px;cursor:pointer}
+.btn[disabled]{background:transparent;color:var(--green);border:1px solid var(--green);cursor:default}
+.meter{height:6px;border-radius:3px;background:var(--line);margin-top:6px;position:relative}
+.meter i{position:absolute;inset:0 auto 0 0;border-radius:3px}.meter b{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--ink)}
+.slider label{display:flex;justify-content:space-between;font-size:14px;margin-bottom:6px}
+input[type=range]{width:100%;accent-color:var(--blue)}
+.alloc{display:grid;grid-template-columns:1fr auto auto;gap:8px 14px;font-size:14px;align-items:center}
+.alloc .h{color:var(--mute);font-size:12px}.alloc .num{text-align:right}
+.total{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--line);padding-top:10px;font-size:14px}
+.total .num{color:var(--green);font-size:20px;font-weight:500}
+.formula{font:400 13px/1.4 var(--mono);color:var(--mute);overflow-x:auto;white-space:nowrap}
+.big{font:700 28px/1.1 var(--display)}.big em{font-style:normal;color:var(--red)}
+.drv{display:grid;grid-template-columns:44px 1fr 44px;gap:10px;align-items:center;font-size:14px}
+.drv .track{height:10px;background:var(--line);border-radius:5px;overflow:hidden}.drv .track i{display:block;height:100%;background:var(--red)}
+.ctl{display:flex;align-items:center;gap:10px;margin-top:14px}
+.ctl button{width:40px;height:40px;border-radius:50%;border:1px solid var(--ink);background:var(--bg);font-size:18px;cursor:pointer;color:var(--ink)}
+.ctl button:hover{background:var(--ink);color:#fff}
+.dots{display:flex;gap:6px;margin-left:auto}.dots i{width:8px;height:8px;border-radius:50%;background:var(--line)}.dots i.on{background:var(--blue)}
+.flow{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:30px;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.step{padding:16px;border-left:1px solid var(--line);display:flex;flex-direction:column;gap:6px}
+.step:first-child{border-left:0}
+.step .kick{color:var(--mute)}.step h3{font-size:19px}.step p{margin:0;font-size:14px;color:var(--mute)}
+@media (max-width:640px){.flow{grid-template-columns:1fr}.step{border-left:0;border-top:1px solid var(--line)}.step:first-child{border-top:0}}
+</style>
+<section id="product"><div class="wrap">
+  <div class="phead">
+    <div><div class="kick">What I built</div><h2>NEXUS answers four questions. Swipe through them.</h2></div>
+    <span class="sample">Sample data</span>
+  </div>
+  <div class="reel" id="reel" tabindex="0" aria-label="NEXUS screens">
+    <article class="screen"><div class="chrome"><i>1 / 4</i><b>Is anything on fire?</b></div><div class="body">
+      <p>The Today view flags the problem and names the cause. Data errors are fixed in one tap, with no ticket.</p>
+      <div>
+        <div class="row"><span class="stripe s-hi"></span><div><strong>Meta Prospecting: CPA up 42%</strong><small>Cause: conversion rate fell after Tuesday's landing page change</small></div><span class="pill cut">Act today</span></div>
+        <div class="row"><span class="stripe s-mid"></span><div><strong>3 new campaigns have no dimension</strong><small>"uS search n-brand prsp v2 test" &rarr; Search, Non-brand, Prospecting</small></div><button class="btn" id="approve">Approve</button></div>
+        <div class="row"><span class="stripe s-ok"></span><div><strong>Data QA passed</strong><small>Spend, clicks and revenue match across joined sources</small></div><span class="pill keep">Clean</span></div>
+      </div></div></article>
+    <article class="screen"><div class="chrome"><i>2 / 4</i><b>Where is money wasted?</b></div><div class="body">
+      <p>Each campaign is judged against the target for its role. The black mark is the target.</p>
+      <div>
+        <div class="row"><span class="stripe s-hi"></span><div><strong>Meta Broad Retargeting</strong><small>ROAS <span class="num">1.4</span> vs target <span class="num">3.0</span></small><div class="meter"><i style="width:28%;background:var(--red)"></i><b style="left:60%"></b></div></div><span class="pill cut">Cut</span></div>
+        <div class="row"><span class="stripe s-hi"></span><div><strong>Google Display Prospecting</strong><small>ROAS <span class="num">0.6</span> vs target <span class="num">1.2</span></small><div class="meter"><i style="width:12%;background:var(--red)"></i><b style="left:24%"></b></div></div><span class="pill cut">Cut</span></div>
+        <div class="row"><span class="stripe s-mid"></span><div><strong>Meta Prospecting Video</strong><small>ROAS <span class="num">1.1</span> vs target <span class="num">1.2</span></small><div class="meter"><i style="width:22%;background:var(--amber)"></i><b style="left:24%"></b></div></div><span class="pill watch">Too early</span></div>
+        <div class="row"><span class="stripe s-ok"></span><div><strong>Google Shopping Non-brand</strong><small>ROAS <span class="num">3.9</span> vs target <span class="num">2.5</span></small><div class="meter"><i style="width:78%;background:var(--green)"></i><b style="left:50%"></b></div></div><span class="pill keep">Keep</span></div>
+      </div></div></article>
+    <article class="screen"><div class="chrome"><i>3 / 4</i><b>Where does the next dollar go?</b></div><div class="body">
+      <p>Saturation curves show where extra budget still pays back. Move the slider.</p>
+      <div class="slider"><label for="extra"><span>Extra monthly budget</span><span class="num" id="extra-v"></span></label>
+      <input type="range" id="extra" min="0" max="50000" step="1000" value="20000"></div>
+      <div class="alloc" id="alloc"></div>
+      <div class="total"><span>Expected extra revenue</span><span class="num" id="rev"></span></div></div></article>
+    <article class="screen"><div class="chrome"><i>4 / 4</i><b>Why did performance change?</b></div><div class="body">
+      <p>Root cause analysis splits CPA into three drivers. Code does the math. AI only explains it.</p>
+      <div class="formula">CPA = CPM &divide; (1,000 &times; CTR &times; CVR)</div>
+      <div class="big" id="cpa"></div>
+      <div id="drivers" style="display:flex;flex-direction:column;gap:10px"></div>
+      <p id="verdict"></p></div></article>
+  </div>
+  <div class="ctl"><button id="prev" aria-label="Previous screen">&larr;</button><button id="next" aria-label="Next screen">&rarr;</button><div class="dots" id="dots"><i class="on"></i><i></i><i></i><i></i></div></div>
+
+  <div class="flow">
+    <div class="step"><div class="kick">Layer 1 &middot; Data engineering</div><h3>Raw data &rarr; trusted data</h3><p>AI renames columns, joins datasets and tags campaigns. A person approves. Built to replace a 3 to 4 week setup.</p></div>
+    <div class="step"><div class="kick">Layer 2 &middot; Analysis</div><h3>Trusted data &rarr; decisions</h3><p>Today view, root cause analysis, change verdicts, monthly and quarterly plans.</p></div>
+    <div class="step"><div class="kick">Layer 3 &middot; Data science</div><h3>Decisions &rarr; proof</h3><p>Hybrid MMM, incrementality test plans with power checks, halo analysis.</p></div>
+  </div>
+</div></section>
+
+<style>
+.tl{margin-top:22px;border-left:2px solid var(--ink);padding-left:20px;display:flex;flex-direction:column;gap:30px}
+.role{position:relative;display:flex;flex-direction:column;gap:8px}
+.role::before{content:"";position:absolute;left:-27px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--ink)}
+.role.now::before{background:var(--blue);border-color:var(--blue)}
+.role .when{font:400 12px/1 var(--mono);color:var(--mute)}
+.role h3{font-size:22px}.role h3 span{font-family:var(--sans);font-weight:400;font-size:16px;color:var(--mute)}
+.role>p{margin:0;font-size:15px;color:var(--mute);max-width:60ch}
+details{border:1px solid var(--line);border-radius:10px;max-width:68ch;background:var(--bg)}
+details[open]{border-color:var(--ink);background:var(--soft)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 14px;font-weight:600;font-size:15px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font:400 20px/1 var(--mono);color:var(--blue)}
+details[open] summary::after{content:"\2212"}
+summary .tag{margin-left:auto;font:500 11px/1 var(--mono);color:var(--green);border:1px solid var(--green);border-radius:99px;padding:5px 8px;white-space:nowrap}
+details dl{margin:0;padding:0 14px 14px;display:grid;grid-template-columns:62px 1fr;gap:6px 12px;font-size:14px}
+details dt{font:500 11px/1.9 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--blue)}
+details dd{margin:0}
+.plain{margin:0;padding-left:18px;font-size:15px;display:flex;flex-direction:column;gap:4px;max-width:62ch}
+.hint{font-size:13px;color:var(--mute);margin:6px 0 0}
+</style>
+<section id="career"><div class="wrap">
+  <div class="kick">Career</div><h2>The problems I solved before NEXUS</h2>
+  <p class="hint">Tap a project to see the problem, how I solved it and the result.</p>
+  <div class="tl">
+    <div class="role now"><div class="when">Jan 2026 &ndash; now &middot; Los Gatos, CA</div><h3>Founder, Marketing Intelligence Architect <span>NEXUS</span></h3>
+      <p>Designed, built and shipped the whole product above: data layer, media intelligence, MMM, AI cost control and UI.</p></div>
+
+    <div class="role"><div class="when">Nov 2023 &ndash; Sep 2024 &middot; Remote</div><h3>Insights Data Analyst <span>Tinuiti</span></h3>
+      <details><summary>Parts Town: brands fighting each other for the same ads</summary><dl>
+        <dt>Problem</dt><dd>Parts Town bought several companies and kept each brand running its own ads. They bid on the same categories and paid to compete with each other.</dd>
+        <dt>How</dt><dd>Led the project. Used auction insights to show the overlap, then YouGov and SEMRush to measure which brands customers knew.</dd>
+        <dt>Result</dt><dd>A brand consolidation plan that ends the internal bidding and protects revenue during the switch.</dd></dl></details>
+      <details><summary>Parts Town: is search spend worth it?</summary><dl>
+        <dt>Problem</dt><dd>Search budget was hard to defend on its own numbers.</dd>
+        <dt>How</dt><dd>Ran a halo analysis to measure how search campaigns lift results in other channels.</dd>
+        <dt>Result</dt><dd>Evidence the team used to justify search spend.</dd></dl></details>
+      <details><summary>Etsy: reports that send themselves <span class="tag">2.5 hrs / week saved</span></summary><dl>
+        <dt>Problem</dt><dd>Reports and MMM input files were prepared and sent by hand.</dd>
+        <dt>How</dt><dd>Wrote SQL and Python scripts that email each report and upload the MMM files by FTP.</dd>
+        <dt>Result</dt><dd>Fully automated delivery.</dd></dl></details>
+      <details><summary>New country launch</summary><dl>
+        <dt>Problem</dt><dd>The client needed to know if a new country was worth entering, and where to advertise.</dd>
+        <dt>How</dt><dd>Sized the total addressable market and compared the ad platforms used there.</dd>
+        <dt>Result</dt><dd>A launch recommendation with market size and target platforms.</dd></dl></details>
+      <details><summary>What competitors do to our costs</summary><dl>
+        <dt>Problem</dt><dd>Nobody could say how much competitor activity was moving CPC and CTR.</dd>
+        <dt>How</dt><dd>Tested auction insights data against CPC and CTR across categories.</dd>
+        <dt>Result</dt><dd>A clear view of the most competitive categories, used to guide spend.</dd></dl></details>
+    </div>
+
+    <div class="role"><div class="when">Jan 2022 &ndash; Oct 2023 &middot; Remote</div><h3>Insights Associate Data Analyst <span>Tinuiti</span></h3>
+      <p>Managed Tableau Prep data pipelines for clients including Abbott, Audible and Grove.</p>
+      <details><summary>Pipelines that used too much server time <span class="tag">&minus;30% run time</span></summary><dl>
+        <dt>Problem</dt><dd>Client pipelines ran fully in Tableau Prep and took a lot of server time.</dd>
+        <dt>How</dt><dd>Designed a hybrid Tableau Prep pipeline that does less of the heavy work on the server.</dd>
+        <dt>Result</dt><dd>Server run time down 30%.</dd></dl></details>
+      <details><summary>Moving client data to AWS Redshift</summary><dl>
+        <dt>Problem</dt><dd>Client data had to move from Tableau Prep to a warehouse without breaking reports.</dd>
+        <dt>How</dt><dd>Led the transfer, wrote the documentation and ran QA on the data.</dd>
+        <dt>Result</dt><dd>Client data running on Redshift, documented and checked.</dd></dl></details>
+    </div>
+
+    <div class="role"><div class="when">Jun 2018 &ndash; Jun 2020 &middot; Remote</div><h3>Marketing Manager <span>Social Brandits</span></h3>
+      <ul class="plain">
+        <li>Managed 20+ accounts a month across websites, SEO and digital ads, with a 20% sales increase.</li>
+        <li>Lowered cost per lead by 10% year over year with Google Ads targeting built on CRM and demographic data.</li>
+        <li>Grew customer engagement by 40% through social media strategy.</li></ul></div>
+  </div>
+</div></section>
+
+<style>
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:18px}
+.cols h3{font-size:17px;margin-bottom:8px}.cols p{margin:0;font-size:14px;color:var(--mute)}
+.edu{margin:22px 0 0;font-size:14px;color:var(--mute);max-width:70ch}
+@media (max-width:640px){.cols{grid-template-columns:1fr}}
+.end{background:var(--ink);color:#fff;border:0}
+.end h2{color:#fff}.end .kick{color:#9DB2FF}
+.end .lines{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:14px;font-size:16px}
+.end a{color:#fff}
+</style>
+<section><div class="wrap">
+  <div class="kick">Toolkit</div><h2>What I work with</h2>
+  <div class="cols">
+    <div><h3>Measurement</h3><p>Marketing Mix Modeling, Bayesian inference, incrementality testing, root cause analysis, halo analysis, A/B testing, forecasting</p></div>
+    <div><h3>Data</h3><p>SQL, Python, Postgres, DBT, BigQuery, Amazon Redshift, Tableau and Tableau Prep, Meta and Google Ads APIs</p></div>
+    <div><h3>AI and product</h3><p>LLM orchestration, model routing and cost control, semantic layers, React, Docker, GCP, product and UI design</p></div>
+  </div>
+  <p class="edu">MS Marketing, Santa Clara University &middot; MBA Marketing and International Business, Amity University &middot; Amazon Marketing Cloud, Amazon Ad Server, Google Analytics, IBM Data Science Professional Certificate</p>
+</div></section>
+
+<section class="end" id="contact"><div class="wrap">
+  <div class="kick">Contact</div><h2>Want this thinking on your team?</h2>
+  <div class="lines"><span>gurpinderb07@gmail.com</span><span>408-409-0465</span><span>Los Gatos, CA</span>
+    <a id="lnk-demo" hidden>Live product</a><a id="lnk-li" href="https://www.linkedin.com/in/gurpinder-brar/">LinkedIn</a></div>
+</div></section>
+
+<script>
+// Add your URLs here; a link stays hidden while its URL is empty.
+var LINKS={demo:"",linkedin:"https://www.linkedin.com/in/gurpinder-brar/"};
+[["lnk-demo",LINKS.demo],["lnk-li",LINKS.linkedin]].forEach(function(p){var a=document.getElementById(p[0]);if(p[1]){a.href=p[1];a.hidden=false}});
+
+// Swipe reel
+var reel=document.getElementById('reel'),screens=[].slice.call(reel.children),dots=[].slice.call(document.getElementById('dots').children);
+function cur(){var best=0,d=1e9;screens.forEach(function(s,i){var x=Math.abs(s.offsetLeft-reel.offsetLeft-reel.scrollLeft);if(x<d){d=x;best=i}});return best}
+function go(i){i=Math.max(0,Math.min(screens.length-1,i));reel.scrollTo({left:screens[i].offsetLeft-reel.offsetLeft,behavior:'smooth'})}
+document.getElementById('prev').addEventListener('click',function(){go(cur()-1)});
+document.getElementById('next').addEventListener('click',function(){go(cur()+1)});
+reel.addEventListener('keydown',function(e){if(e.target.tagName==='INPUT')return;if(e.key==='ArrowRight'){e.preventDefault();go(cur()+1)}if(e.key==='ArrowLeft'){e.preventDefault();go(cur()-1)}});
+reel.addEventListener('scroll',function(){var c=cur();dots.forEach(function(d,i){d.className=i===c?'on':''})});
+
+// One-tap approve
+var ap=document.getElementById('approve');
+ap.addEventListener('click',function(){ap.textContent='Approved';ap.disabled=true});
+
+// Next dollar: greedy allocation along saturation curves, revenue = a*ln(1+spend/b)
+var CH=[{n:'Google Shopping',a:50000,b:25000,s:20000},{n:'Google Search non-brand',a:45000,b:12000,s:30000},{n:'Meta Prospecting',a:60000,b:20000,s:40000}];
+var usd=function(v){return '$'+Math.round(v).toLocaleString('en-US')};
+function alloc(){
+  var extra=+document.getElementById('extra').value,add=CH.map(function(){return 0}),rev=0,step=500;
+  for(var left=extra;left>0;left-=step){var best=0,bm=-1;CH.forEach(function(c,i){var m=c.a/(c.b+c.s+add[i]);if(m>bm){bm=m;best=i}});
+    var c=CH[best];rev+=c.a*(Math.log(1+(c.s+add[best]+step)/c.b)-Math.log(1+(c.s+add[best])/c.b));add[best]+=step}
+  document.getElementById('extra-v').textContent=usd(extra);
+  var h='<span class="h">Channel</span><span class="h num">Add</span><span class="h num">Next-dollar ROAS</span>';
+  CH.forEach(function(c,i){h+='<span>'+c.n+'</span><span class="num">'+usd(add[i])+'</span><span class="num">'+(c.a/(c.b+c.s+add[i])).toFixed(2)+'</span>'});
+  document.getElementById('alloc').innerHTML=h;document.getElementById('rev').textContent=usd(rev);
+}
+document.getElementById('extra').addEventListener('input',alloc);alloc();
+
+// Why: CPA decomposition, log share of each driver
+var A={cpm:12.40,ctr:.0150,cvr:.030},B={cpm:13.10,ctr:.0145,cvr:.023};
+var cpa=function(x){return x.cpm/(1000*x.ctr*x.cvr)};
+(function(){
+  var a=cpa(A),b=cpa(B),parts=[['CPM',Math.log(B.cpm/A.cpm)],['CTR',-Math.log(B.ctr/A.ctr)],['CVR',-Math.log(B.cvr/A.cvr)]];
+  var tot=parts.reduce(function(s,p){return s+p[1]},0);
+  document.getElementById('cpa').innerHTML='CPA $'+a.toFixed(2)+' &rarr; <em>$'+b.toFixed(2)+'</em>';
+  document.getElementById('drivers').innerHTML=parts.map(function(p){var w=Math.round(p[1]/tot*100);return '<div class="drv"><span class="mono">'+p[0]+'</span><span class="track"><i style="width:'+w+'%"></i></span><span class="num">'+w+'%</span></div>'}).join('');
+  var top=parts.slice().sort(function(x,y){return y[1]-x[1]})[0];
+  document.getElementById('verdict').textContent=top[0]+' explains '+Math.round(top[1]/tot*100)+'% of the rise. Fix the landing page before touching bids.';
+})();
+</script>
+</body>
+</html>
